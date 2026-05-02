@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lección 8 – La fe | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f7f9; padding:20px; position:relative }
+    h1 { text-align:center; color:#2c3e50 }
+    .versiculo {
+      background:#fff; border-left:5px solid #34495e;
+      padding:15px; margin-bottom:20px; font-style:italic
+    }
+    .boton, .sub-boton, .volver {
+      display:flex; align-items:center; gap:10px; width:100%;
+      padding:15px; margin:10px 0; font-size:16px;
+      background:#3498db; color:#fff; border:none;
+      border-radius:8px; cursor:pointer; text-align:left
+    }
+    .sub-boton{ background:#27ae60 }
+    .volver{ background:#7f8c8d }
+    .boton:hover, .sub-boton:hover, .volver:hover{ opacity:.9 }
+    .contenido, .sub-contenido{
+      display:none; padding:15px; background:#fff;
+      border:2px solid #2980b9; border-radius:8px; margin-bottom:20px
+    }
+    .color-dot{ width:14px; height:14px; border-radius:50%; display:inline-block }
+    .dot-yellow{ background:yellow }
+    .dot-blue{ background:navy }
+    .dot-green{ background:green }
+    .dot-red{ background:red }
+    ul{ margin-top:10px }
+    .marca{ position:fixed; bottom:10px; right:20px; color:#888; font-weight:bold }
+    .ejemplo{ color:#555; font-style:italic; margin-top:8px }
+    .desarrollo{ margin-top:6px; color:#333; font-size:14px }
+    .nota{ font-size:13px; color:#555; margin-top:8px }
+  </style>
+</head>
+<body>
+  <h1>Lección 8: La fe – Guía Interactiva MEAC</h1>
+
+  <div class="versiculo">
+    “La fe es la certeza de lo que esperamos, la convicción de lo que no vemos”.<br/>
+    <strong>Hebreos 11:1</strong>
+  </div>
+
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')">
+      <span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón
+    </button>
+    <button class="boton" onclick="mostrarSeccion('explora')">
+      <span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra
+    </button>
+    <button class="boton" onclick="mostrarSeccion('aplica')">
+      <span class="color-dot dot-green"></span> APLICA – Examina tu fe
+    </button>
+    <button class="boton" onclick="mostrarSeccion('crea')">
+      <span class="color-dot dot-red"></span> CREA – Comparte y fortalece
+    </button>
+  </div>
+
+  <!-- MOTIVA -->
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> Cuando piensas en tu fe hoy, ¿dirías que está firme, que está luchando por mantenerse, o que necesita ser renovada? ¿Qué situaciones concretas lo muestran en tu vida?</p>
+    <p class="ejemplo">Ejemplo 1: “Siento que mi fe ha sido probada, pero todavía sigo creyendo que Dios está obrando aunque no vea todo con claridad”.</p>
+    <p class="ejemplo">Ejemplo 2: “Reconozco que mi fe necesita ser renovada, porque a veces dudo mucho cuando las respuestas de Dios tardan”.</p>
+  </div>
+
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Dinámica:</strong> El maestro invita a todo el grupo, sin dividirlo, a participar desde su asiento. Cada persona completa en voz alta una frase breve: “Mi fe se fortalece cuando…” o “Lo que más desafía mi fe es…”. Todos participan con respeto, teniendo a la mano solo la Biblia y el folleto.</p>
+    <p class="ejemplo">Ejemplo 1: “Mi fe se fortalece cuando recuerdo cómo Dios me ha guiado en otras etapas difíciles”.</p>
+    <p class="ejemplo">Ejemplo 2: “Lo que más desafía mi fe es cuando no entiendo por qué Dios permite ciertas pruebas”.</p>
+  </div>
+
+  <!-- EXPLORA -->
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Marcos 8:11, 12<br/>
+      <span class="desarrollo">Los fariseos pidieron una señal, pero Jesús mostró que el problema no era falta de evidencias, sino dureza espiritual. La fe verdadera no se construye exigiendo pruebas a nuestra medida, sino respondiendo a la luz que Dios ya ha dado.</span><br/>
+
+      Mateo 15:21–28<br/>
+      <span class="desarrollo">La mujer cananea mostró una fe perseverante y humilde. Aunque su situación era difícil y su respuesta no fue inmediata, ella siguió confiando en Jesús y recibió la bendición que buscaba.</span><br/>
+
+      Lucas 7:1–10<br/>
+      <span class="desarrollo">El centurión entendió la autoridad de Cristo y creyó en su palabra sin exigir una presencia física ni una señal visible. Su fe fue reconocida por Jesús como una fe extraordinaria.</span><br/>
+
+      Efesios 2:8<br/>
+      <span class="desarrollo">La salvación es por gracia por medio de la fe. Este texto enseña que la fe no nace del orgullo humano, sino que es una respuesta al don misericordioso de Dios.</span><br/>
+
+      Hebreos 11<br/>
+      <span class="desarrollo">Este capítulo presenta la fe como certeza y convicción, y muestra que una relación viva con Dios siempre ha dependido de confiar en él. La fe no es solo una idea, sino una manera de vivir y obedecer.</span><br/>
+
+      Apocalipsis 14:12<br/>
+      <span class="desarrollo">El pueblo fiel de Dios en el tiempo del fin se caracteriza por guardar los mandamientos y tener la fe de Jesús. No se trata solo de creer en Jesús, sino de reflejar su misma confianza y dependencia del Padre.</span><br/>
+
+      Romanos 12:3<br/>
+      <span class="desarrollo">Dios repartió a cada uno una medida de fe. Esto nos recuerda que nadie debe jactarse, y que toda vida espiritual comienza con lo que Dios mismo concede.</span><br/>
+
+      Mateo 26:36–42<br/>
+      <span class="desarrollo">En Getsemaní, Jesús manifestó una fe perfecta al someter su voluntad a la del Padre. Su ejemplo enseña que la fe más profunda no siempre elimina el dolor, pero sí permanece obediente y confiada en medio de la prueba.</span>
+    </p>
+    <p class="nota">Sugerencia: lean cada texto en voz alta y, después de cada lectura, pidan a una o dos personas que resuman el pasaje en una palabra o frase breve como: “confianza”, “perseverancia”, “sumisión”, “don”, “certeza”, “obediencia”.</p>
+  </div>
+
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>Según Marcos 8:11, 12, ¿por qué pedir señales no siempre es una muestra de fe verdadera?</li>
+      <p class="ejemplo">Ejemplo 1: “Porque uno puede tener muchas evidencias delante y aun así seguir resistiendo a Dios”.</p>
+      <p class="ejemplo">Ejemplo 2: “A veces pedir señales es una forma de querer que Dios responda a nuestras condiciones en vez de confiar en lo que ya ha revelado”.</p>
+
+      <li>¿Qué te enseña la fe de la mujer cananea en Mateo 15:21–28 acerca de perseverar cuando la respuesta parece tardar?</li>
+      <p class="ejemplo">Ejemplo 1: “Me enseña a no rendirme rápidamente, sino a seguir buscando a Jesús con humildad y confianza”.</p>
+      <p class="ejemplo">Ejemplo 2: “Aprendo que la fe perseverante no se ofende fácilmente, sino que se aferra a la misericordia del Señor”.</p>
+
+      <li>En Lucas 7:1–10, ¿qué revela la actitud del centurión acerca de una fe madura y razonable?</li>
+      <p class="ejemplo">Ejemplo 1: “Revela que él entendió que la palabra de Cristo tiene autoridad suficiente para obrar aunque él no vea el milagro con sus ojos”.</p>
+      <p class="ejemplo">Ejemplo 2: “También muestra humildad, porque no se consideró digno, pero sí confió plenamente en el poder de Jesús”.</p>
+
+      <li>¿Por qué Efesios 2:8 y Romanos 12:3 ayudan a entender que la fe no es motivo de orgullo personal?</li>
+      <p class="ejemplo">Ejemplo 1: “Porque la fe misma está relacionada con la gracia y con lo que Dios da, no con mérito humano”.</p>
+      <p class="ejemplo">Ejemplo 2: “Eso me recuerda que no puedo sentirme superior a otros, sino depender humildemente del Señor”.</p>
+
+      <li>¿Qué significa para ti tener “la fe de Jesús” según Apocalipsis 14:12 y Mateo 26:36–42?</li>
+      <p class="ejemplo">Ejemplo 1: “Significa confiar en Dios como Jesús confió, aun cuando el camino sea difícil y doloroso”.</p>
+      <p class="ejemplo">Ejemplo 2: “Es vivir con obediencia y entrega, permitiendo que Cristo sea el fundamento de mi fe cada día”.</p>
+    </ul>
+  </div>
+
+  <!-- APLICA -->
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✨ Actividad de compromiso</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿En qué área concreta necesitas ejercitar más la fe hoy: en una prueba, en una espera, en una decisión, en una lucha espiritual o en tu comunión diaria con Dios? ¿Qué paso específico puedes dar desde ahora?</p>
+    <p class="ejemplo">Ejemplo 1: “Necesito confiar más en medio de una preocupación familiar; voy a dejar de alimentar mi temor y presentar ese asunto en oración cada día”.</p>
+    <p class="ejemplo">Ejemplo 2: “Debo fortalecer mi comunión diaria; voy a leer la Biblia y orar cada mañana antes de empezar mis actividades”.</p>
+  </div>
+
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Actividad guiada:</strong><br/>
+      1) El maestro pide que todos piensen en silencio en una situación donde necesitan fe más firme.<br/>
+      2) Luego, uno por uno, quienes deseen expresan una frase breve comenzando con: “Señor, ayúdame a confiar en ti en…”.<br/>
+      3) El maestro termina con una oración general pidiendo una fe más viva, humilde, perseverante y semejante a la de Jesús.</p>
+    <p class="ejemplo">Ejemplo 1: “Señor, ayúdame a confiar en ti en esta etapa de incertidumbre que estoy viviendo”.</p>
+    <p class="ejemplo">Ejemplo 2: “Señor, ayúdame a confiar en ti aunque todavía no vea claramente la respuesta”.</p>
+  </div>
+
+  <!-- CREA -->
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal final</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Durante esta semana, fortalece tu fe de manera práctica. Escoge una promesa bíblica, repítela en oración cada día y decide confiar en Dios en un asunto específico sin depender solo de lo que sientes o ves.</p>
+    <p class="ejemplo">Ejemplo 1: “Voy a memorizar Hebreos 11:1 y repetirlo cada vez que sienta que la duda quiere dominar mi mente”.</p>
+    <p class="ejemplo">Ejemplo 2: “Voy a poner en manos de Dios una preocupación concreta y recordar cada día que él sigue obrando aunque yo no lo vea”.</p>
+  </div>
+
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad grupal:</strong><br/>
+      El maestro invita a todo el grupo a construir oralmente una declaración final. Cada participante aporta una frase breve que empiece con: “Como grupo queremos vivir una fe que…”. Luego el maestro une las ideas y todos repiten la declaración final juntos.</p>
+    <p class="ejemplo">Ejemplo 1: “Como grupo queremos vivir una fe que confía en la Palabra de Dios aunque no vea todo con claridad”.</p>
+    <p class="ejemplo">Ejemplo 2: “Como grupo queremos vivir una fe humilde, perseverante y centrada en Jesús hasta el fin”.</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id){
+      ocultarTodo();
+      document.getElementById('inicio').style.display='none';
+      document.getElementById(id).style.display='block';
+    }
+    function mostrarDetalle(id){
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display='none');
+      document.getElementById(id).style.display='block';
+    }
+    function volverInicio(){
+      ocultarTodo();
+      document.getElementById('inicio').style.display='block';
+    }
+    function ocultarTodo(){
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display='none');
+    }
+  </script>
+</body>
+</html>
